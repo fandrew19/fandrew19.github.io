@@ -6,6 +6,14 @@
 
 - year: 2026
   cite: >-
+    Kuja, J.O., Waruhiu, C.R., Hayah, I., <b>Adu, A.F.</b>, et al.
+    Contributions of <b>biodiversity genomics and bioinformatics</b> to Africa’s One Health plans.
+    <i>Nature Sustainability.</i>
+  url: https://doi.org/10.1038/s41893-026-01995-5
+  link_text: doi.org/10.1038/s41893‑026‑01995‑5
+
+- year: 2026
+  cite: >-
     Ebenezer, T.E., El Allali, A., Hayah, I., Sharaf, A., Muzemil, S., <b>Adu, A.F.</b>, et al.
     The <b>African DSI DataBank</b>: a federated infrastructure for Africa's genomic and biodiversity data.
     <i>Nature Reviews Genetics.</i>
@@ -27,14 +35,6 @@
     <i>bioRxiv.</i>
   url: https://doi.org/10.64898/2026.02.28.708734
   link_text: doi.org/10.64898/2026.02.28.708734
-
-- year: 2026
-  cite: >-
-    Kuja, J.O., Waruhiu, C.R., Hayah, I., <b>Adu, A.F.</b>, et al.
-    Contributions of <b>African biodiversity genomics and bioinformatics</b> to the One Health nexus.
-    Preprint.
-  url: https://doi.org/10.5281/zenodo.18424656
-  link_text: doi.org/10.5281/zenodo.18424656
 
 - year: 2025
   cite: >-
