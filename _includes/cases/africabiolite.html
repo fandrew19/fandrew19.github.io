@@ -7,6 +7,7 @@
       <dt>channels</dt><dd>USSD, SMS, WhatsApp</dd>
       <dt>sources</dt><dd>Ensembl, UCSC, GTEx, EMBL‑EBI, UniProt, ENA, NCBI, 1000 Genomes</dd>
     </dl>
+    <a class="case-link" href="https://doi.org/10.5281/zenodo.25427821" target="_blank" rel="noopener">read the AI preprint →</a>
   </aside>
   <div class="case-body">
     <h3>AfricaBioLite</h3>
@@ -32,6 +33,8 @@
     </div>
     <h4>Keeping it correct</h4>
     <p>Upstream databases rename species and replace assemblies. A weekly CI job runs real queries end to end, rebuilds the species catalogue (assemblies and chromosome‑name maps) from Ensembl, and re‑verifies every trait locus by gene ID.</p>
+    <h4>Where it fits</h4>
+    <p>The 2026 preprint on AI and benefit‑sharing in African biodiversity data, which I co‑authored, recommends an African BioLite initiative to promote lightweight, reproducible AI tools across the continent.</p>
     <div class="kvs">
       <span><b>tests</b> 284 offline, with recorded API fixtures</span>
       <span><b>ops</b> systemd + nginx, Redis worker, weekly live‑API checks</span>
